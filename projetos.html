@@ -14,8 +14,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="projects.css" />
 </head>
-<body class="projects-page">
+<body class="projects-gallery">
 <div class="progress" id="progress" aria-hidden="true"></div>
 
 <header class="nav" id="nav">
@@ -39,35 +40,20 @@
 </header>
 
 <main>
-<div class="stage" id="stage">
-
-  <!-- Coluna esquerda (desktop): texto no topo e imagem do projeto ativo embaixo. Montada pelo JS. -->
-  <aside class="side" aria-label="Detalhes do projeto selecionado">
-    <div class="side-intro">
-      <a class="back" href="index.html#projetos">← Voltar ao portfólio</a>
-      <p class="lead">Passe o mouse ou role a lista para ver cada projeto.</p>
-    </div>
-    <!-- Para trocar uma imagem: mude o data-img do projeto na lista (arquivos em assets/projetos/) -->
-    <div class="media" id="media" aria-live="polite">
-      <div class="count" id="count" aria-hidden="true"><span>01</span> / 13</div>
-      <div class="cap" id="cap"></div>
-    </div>
-  </aside>
+<div class="work-index" id="stage">
+  <aside class="work-preview" aria-hidden="true"><img id="work-preview-image" alt="" /></aside>
 
   <!-- Coluna direita: lista. No celular vira uma sequência de cards (foto, descrição e link). -->
-  <section class="list" id="list" aria-labelledby="titulo">
+  <section class="work-list" id="list" aria-labelledby="titulo">
     <header class="list-head">
       <h1 id="titulo">Projetos</h1>
       <span class="n">13</span>
     </header>
-    <div class="p-lead m-only">
-      <a class="back" href="index.html#projetos">← Voltar ao portfólio</a>
-      <p class="lead">Sistemas, sites, apps e trabalhos de aula que fiz ou de que participei.</p>
-    </div>
 
-    <article class="p-row reveal" data-color="#2456a6" data-img="assets/projetos/estagios.jpg">
+
+    <article class="p-row" data-slug="controle-de-estagio" data-color="#2456a6" data-img="assets/projetos/estagios.jpg">
       <img class="m-img" src="assets/projetos/estagios.jpg" alt="Capa do projeto Controle de Estágio" loading="lazy" />
-      <h2 class="p-title-wrap"><a class="p-head" href="https://estagiarios.labia.ifc.edu.br/" target="_blank" rel="noopener"><span class="p-num">01</span><span class="p-title">Controle de Estágio</span><span class="p-cat">Sistema web</span></a></h2>
+      <h2 class="p-title-wrap"><a class="p-head" href="projeto.html?projeto=controle-de-estagio"><span class="p-num">01</span><span class="p-title">Controle de Estágio</span><span class="p-cat">Sistema web</span></a></h2>
       <div class="p-details">
         <span class="where">Fábrica de Software · IFC Videira</span>
         <p>Sistema para acompanhar o estágio dos cursos técnicos integrados: registro de atividades e horas, fichas de avaliação e ata da banca em PDF.</p>
@@ -76,9 +62,9 @@
       </div>
     </article>
 
-    <article class="p-row reveal" data-color="#69a7ec" data-img="assets/projetos/sgp.svg">
+    <article class="p-row" data-slug="gestao-de-portarias" data-color="#69a7ec" data-img="assets/projetos/sgp.svg">
       <img class="m-img" src="assets/projetos/sgp.svg" alt="Apresentação visual do projeto" loading="lazy" />
-      <h2 class="p-title-wrap"><a class="p-head" href="https://github.com/willian-hm/sistema-gestao-de-portarias" target="_blank" rel="noopener"><span class="p-num">02</span><span class="p-title">Gestão de Portarias</span><span class="p-cat">Pesquisa</span></a></h2>
+      <h2 class="p-title-wrap"><a class="p-head" href="projeto.html?projeto=gestao-de-portarias"><span class="p-num">02</span><span class="p-title">Gestão de Portarias</span><span class="p-cat">Pesquisa</span></a></h2>
       <div class="p-details">
         <span class="where">Pesquisa · IFC Videira</span>
         <p>Aplicação web para cadastrar, consultar e gerar portarias institucionais, com acesso por perfil. Evolução de um protótipo feito em Google Sheets.</p>
@@ -87,9 +73,9 @@
       </div>
     </article>
 
-    <article class="p-row reveal" data-color="#21b8d5" data-img="assets/projetos/appventura.svg">
+    <article class="p-row" data-slug="appventura" data-color="#21b8d5" data-img="assets/projetos/appventura.svg">
       <img class="m-img" src="assets/projetos/appventura.svg" alt="Apresentação visual do projeto" loading="lazy" />
-      <h2 class="p-title-wrap"><a class="p-head" href="https://github.com/fabricioifc/AppVentura" target="_blank" rel="noopener"><span class="p-num">03</span><span class="p-title">AppVentura</span><span class="p-cat">Extensão</span></a></h2>
+      <h2 class="p-title-wrap"><a class="p-head" href="projeto.html?projeto=appventura"><span class="p-num">03</span><span class="p-title">AppVentura</span><span class="p-cat">Extensão</span></a></h2>
       <div class="p-details">
         <span class="where">Extensão · IFC Videira · 2025</span>
         <p>Oficinas de criação de aplicativos para o ensino fundamental, com temas transversais da BNCC. Atuei como bolsista em 2025, com coordenação do prof. Fabricio Bizotto.</p>
@@ -98,9 +84,9 @@
       </div>
     </article>
 
-    <article class="p-row reveal" data-color="#3776ab" data-img="assets/projetos/pylab.jpg">
+    <article class="p-row" data-slug="pylab" data-color="#3776ab" data-img="assets/projetos/pylab.jpg">
       <img class="m-img" src="assets/projetos/pylab.jpg" alt="Capa da aula de Python do PyLab: Fundamentos e Dados, por Vinicius e Willian" loading="lazy" />
-      <h2 class="p-title-wrap"><a class="p-head" href="https://canva.link/h6cr0gj8mz8wej0" target="_blank" rel="noopener"><span class="p-num">04</span><span class="p-title">PyLab</span><span class="p-cat">Extensão</span></a></h2>
+      <h2 class="p-title-wrap"><a class="p-head" href="projeto.html?projeto=pylab"><span class="p-num">04</span><span class="p-title">PyLab</span><span class="p-cat">Extensão</span></a></h2>
       <div class="p-details">
         <span class="where">Projeto de extensão · Ensino de programação</span>
         <p>Projeto de extensão voltado ao ensino de Python, com aulas sobre fundamentos, tipos de dados, condicionais e laços de repetição, acompanhadas de exercícios práticos.</p>
@@ -109,9 +95,9 @@
       </div>
     </article>
 
-    <article class="p-row reveal" data-color="#1685bd" data-img="assets/projetos/ampara.jpg">
+    <article class="p-row" data-slug="ampara" data-color="#1685bd" data-img="assets/projetos/ampara.jpg">
       <img class="m-img" src="assets/projetos/ampara.jpg" alt="Captura da landing page ampara+" loading="lazy" />
-      <h2 class="p-title-wrap"><a class="p-head" href="https://willian-hm.github.io/ampara-mais/" target="_blank" rel="noopener"><span class="p-num">05</span><span class="p-title">ampara+</span><span class="p-cat">Landing page</span></a></h2>
+      <h2 class="p-title-wrap"><a class="p-head" href="projeto.html?projeto=ampara"><span class="p-num">05</span><span class="p-title">ampara+</span><span class="p-cat">Landing page</span></a></h2>
       <div class="p-details">
         <span class="where">Startup</span>
         <p>Landing page de uma startup que conecta quem cuida e quem precisa de cuidado.</p>
@@ -120,9 +106,9 @@
       </div>
     </article>
 
-    <article class="p-row reveal" data-color="#8a9460" data-img="assets/projetos/zelda.jpg">
+    <article class="p-row" data-slug="zelda-breath-of-the-wild" data-color="#8a9460" data-img="assets/projetos/zelda.jpg">
       <img class="m-img" src="assets/projetos/zelda.jpg" alt="Imagem da landing page Zelda Breath of the Wild" loading="lazy" />
-      <h2 class="p-title-wrap"><a class="p-head" href="https://willian-hm.github.io/zelda-botw-lp/" target="_blank" rel="noopener"><span class="p-num">06</span><span class="p-title">Zelda: Breath of the Wild</span><span class="p-cat">Landing page</span></a></h2>
+      <h2 class="p-title-wrap"><a class="p-head" href="projeto.html?projeto=zelda-breath-of-the-wild"><span class="p-num">06</span><span class="p-title">Zelda: Breath of the Wild</span><span class="p-cat">Landing page</span></a></h2>
       <div class="p-details">
         <span class="where">Projeto pessoal</span>
         <p>Landing page temática sobre o jogo, para treinar layout, tipografia e identidade visual.</p>
@@ -131,9 +117,9 @@
       </div>
     </article>
 
-    <article class="p-row reveal" data-color="#5e963c" data-img="assets/projetos/ifc-map.jpg">
+    <article class="p-row" data-slug="mapa-do-ifc" data-color="#5e963c" data-img="assets/projetos/ifc-map.jpg">
       <img class="m-img" src="assets/projetos/ifc-map.jpg" alt="Captura do Mapa do IFC" loading="lazy" />
-      <h2 class="p-title-wrap"><a class="p-head" href="https://willian-hm.github.io/ifc-map/" target="_blank" rel="noopener"><span class="p-num">07</span><span class="p-title">Mapa do IFC</span><span class="p-cat">Site interativo</span></a></h2>
+      <h2 class="p-title-wrap"><a class="p-head" href="projeto.html?projeto=mapa-do-ifc"><span class="p-num">07</span><span class="p-title">Mapa do IFC</span><span class="p-cat">Site interativo</span></a></h2>
       <div class="p-details">
         <span class="where">IFC Videira</span>
         <p>Mapa 2D em pixel art do campus de Videira, publicado no GitHub Pages.</p>
@@ -142,9 +128,9 @@
       </div>
     </article>
 
-    <article class="p-row reveal" data-color="#456f60" data-img="assets/projetos/natal-fab.jpg">
+    <article class="p-row" data-slug="o-ultimo-deploy-do-ano" data-color="#456f60" data-img="assets/projetos/natal-fab.jpg">
       <img class="m-img" src="assets/projetos/natal-fab.jpg" alt="Tela inicial de O Último Deploy do Ano, com a Fábrica de Software em pixel art e decoração natalina" loading="lazy" />
-      <h2 class="p-title-wrap"><a class="p-head" href="https://willian-hm.github.io/natal-fab/" target="_blank" rel="noopener"><span class="p-num">08</span><span class="p-title">O Último Deploy do Ano</span><span class="p-cat">Jogo web</span></a></h2>
+      <h2 class="p-title-wrap"><a class="p-head" href="projeto.html?projeto=o-ultimo-deploy-do-ano"><span class="p-num">08</span><span class="p-title">O Último Deploy do Ano</span><span class="p-cat">Jogo web</span></a></h2>
       <div class="p-details">
         <span class="where">Natal FAB · IFC Videira</span>
         <p>Jogo de aventura e investigação em pixel art, ambientado no IFC Videira. Um último teste na Fábrica de Software coloca o Natal no ambiente errado, dando início a uma comédia interativa.</p>
@@ -153,9 +139,9 @@
       </div>
     </article>
 
-    <article class="p-row reveal" data-color="#9b85ee" data-img="assets/projetos/gym.svg">
+    <article class="p-row" data-slug="gym-tracker" data-color="#9b85ee" data-img="assets/projetos/gym.svg">
       <img class="m-img" src="assets/projetos/gym.svg" alt="Apresentação visual do projeto" loading="lazy" />
-      <h2 class="p-title-wrap"><a class="p-head" href="https://github.com/willian-hm/gym-tracker" target="_blank" rel="noopener"><span class="p-num">09</span><span class="p-title">Gym Tracker</span><span class="p-cat">App mobile</span></a></h2>
+      <h2 class="p-title-wrap"><a class="p-head" href="projeto.html?projeto=gym-tracker"><span class="p-num">09</span><span class="p-title">Gym Tracker</span><span class="p-cat">App mobile</span></a></h2>
       <div class="p-details">
         <span class="where">Projeto pessoal</span>
         <p>App offline para registrar treinos, com cronômetro de descanso e sistema de XP e nível por grupo muscular, no estilo Solo Leveling.</p>
@@ -164,9 +150,9 @@
       </div>
     </article>
 
-    <article class="p-row reveal" data-color="#3776ab" data-img="assets/projetos/pyutils.svg">
+    <article class="p-row" data-slug="python-utils" data-color="#3776ab" data-img="assets/projetos/pyutils.svg">
       <img class="m-img" src="assets/projetos/pyutils.svg" alt="Apresentação visual do projeto" loading="lazy" />
-      <h2 class="p-title-wrap"><a class="p-head" href="https://github.com/willian-hm/python-utils" target="_blank" rel="noopener"><span class="p-num">10</span><span class="p-title">python-utils</span><span class="p-cat">Ferramentas</span></a></h2>
+      <h2 class="p-title-wrap"><a class="p-head" href="projeto.html?projeto=python-utils"><span class="p-num">10</span><span class="p-title">python-utils</span><span class="p-cat">Ferramentas</span></a></h2>
       <div class="p-details">
         <span class="where">Projeto pessoal</span>
         <p>Coleção de utilitários em Python: conversor de mídia com Flask, mini ChatGPT local com Ollama e um relógio. Um laboratório de automação e IA.</p>
@@ -175,9 +161,9 @@
       </div>
     </article>
 
-    <article class="p-row reveal" data-color="#398e9c" data-img="assets/projetos/careerlab.jpg">
+    <article class="p-row" data-slug="careerlab" data-color="#398e9c" data-img="assets/projetos/careerlab.jpg">
       <img class="m-img" src="assets/projetos/careerlab.jpg" alt="Capa do projeto CareerLab" loading="lazy" />
-      <h2 class="p-title-wrap"><a class="p-head" href="https://github.com/willian-hm/CareerLab" target="_blank" rel="noopener"><span class="p-num">11</span><span class="p-title">CareerLab</span><span class="p-cat">Trabalho em equipe</span></a></h2>
+      <h2 class="p-title-wrap"><a class="p-head" href="projeto.html?projeto=careerlab"><span class="p-num">11</span><span class="p-title">CareerLab</span><span class="p-cat">Trabalho em equipe</span></a></h2>
       <div class="p-details">
         <span class="where">Trabalho em equipe</span>
         <p>Rede de conexões e oportunidades de carreira, com cadastro, login, feed de postagens e sistema de seguidores. Feito em equipe com Ana Paula Deon e Rafael Zanelatto.</p>
@@ -186,9 +172,9 @@
       </div>
     </article>
 
-    <article class="p-row reveal" data-color="#a88452" data-img="assets/projetos/cineverse.jpg">
+    <article class="p-row" data-slug="cineverse-2-0" data-color="#a88452" data-img="assets/projetos/cineverse.jpg">
       <img class="m-img" src="assets/projetos/cineverse.jpg" alt="Capa do projeto Cineverse 2.0" loading="lazy" />
-      <h2 class="p-title-wrap"><a class="p-head" href="https://github.com/willian-hm/Cineverse-2.0" target="_blank" rel="noopener"><span class="p-num">12</span><span class="p-title">Cineverse 2.0</span><span class="p-cat">Programação II</span></a></h2>
+      <h2 class="p-title-wrap"><a class="p-head" href="projeto.html?projeto=cineverse-2-0"><span class="p-num">12</span><span class="p-title">Cineverse 2.0</span><span class="p-cat">Programação II</span></a></h2>
       <div class="p-details">
         <span class="where">Programação II</span>
         <p>Site de catálogo de filmes e séries, com cadastro de usuários, perfil e slider de destaques.</p>
@@ -197,9 +183,9 @@
       </div>
     </article>
 
-    <article class="p-row reveal" data-color="#868080" data-img="assets/projetos/livraria.jpg">
+    <article class="p-row" data-slug="livraria-fantastica" data-color="#868080" data-img="assets/projetos/livraria.jpg">
       <img class="m-img" src="assets/projetos/livraria.jpg" alt="Captura do site Livraria Fantástica" loading="lazy" />
-      <h2 class="p-title-wrap"><a class="p-head" href="https://github.com/willian-hm/site-de-vendas" target="_blank" rel="noopener"><span class="p-num">13</span><span class="p-title">Livraria Fantástica</span><span class="p-cat">Lógica de Programação</span></a></h2>
+      <h2 class="p-title-wrap"><a class="p-head" href="projeto.html?projeto=livraria-fantastica"><span class="p-num">13</span><span class="p-title">Livraria Fantástica</span><span class="p-cat">Lógica de Programação</span></a></h2>
       <div class="p-details">
         <span class="where">Lógica de Programação</span>
         <p>Trabalho final da disciplina: site de vendas de livros com página inicial e cadastro de clientes.</p>
